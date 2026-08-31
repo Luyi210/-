@@ -1,0 +1,204 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="theme-color" content="#092840" />
+  <meta name="description" content="高校教师发展与教学竞赛申报路径导航原型" />
+  <title>博雅师发 · 高校教师发展导航</title>
+  <link rel="icon" href="favicon.svg" type="image/svg+xml" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <div class="scroll-progress" aria-hidden="true"><span id="scrollProgress"></span></div>
+
+  <header class="site-header">
+    <a class="brand" href="#top" aria-label="返回首页">
+      <span class="brand-seal">FD</span>
+      <span><strong>博雅师发</strong><small>FACULTY DEVELOPMENT ATLAS</small></span>
+    </a>
+    <nav aria-label="主导航">
+      <a href="#orientation">发展定位</a>
+      <a class="active" href="#route">荣誉路径</a>
+      <a href="#materials">材料管理</a>
+      <a href="#resources">资源库</a>
+    </nav>
+    <button class="header-action" data-scroll="#route">进入申报地图 <span>↘</span></button>
+  </header>
+
+  <main id="top">
+    <section class="hero" aria-labelledby="pageTitle">
+      <div class="hero-grid" aria-hidden="true"></div>
+      <div class="hero-orbit orbit-a" aria-hidden="true"></div>
+      <div class="hero-orbit orbit-b" aria-hidden="true"></div>
+
+      <div class="hero-main">
+        <div class="eyebrow"><span>TEACHING HONORS · 01</span><i></i><span>市级教学成果类</span></div>
+        <p class="hero-kicker">高校教师发展坐标 / 成果凝练阶段</p>
+        <h1 id="pageTitle">上海市<br /><em>教学成果奖</em></h1>
+        <p class="hero-summary">面向长期深耕教学、已形成稳定实践证据的骨干教师与教学团队。<br />这里不只告诉你“是什么”，还会带你走完“怎么申报”。</p>
+        <div class="hero-actions">
+          <button class="primary-action" data-scroll="#orientation">定位我的发展阶段 <span>→</span></button>
+          <button class="text-action" data-scroll="#materials">查看材料清单</button>
+        </div>
+      </div>
+
+      <aside class="hero-brief" aria-label="项目关键信息">
+        <div class="brief-head">
+          <span>本轮申报坐标</span>
+          <span class="live-dot">动态导航已开启</span>
+        </div>
+        <div class="deadline-block">
+          <span>建议预留准备周期</span>
+          <strong>16<small>周</small></strong>
+          <p>从成果盘点到校内遴选的完整准备窗口</p>
+        </div>
+        <dl class="brief-facts">
+          <div><dt>适配阶段</dt><dd>骨干凝练 / 示范引领</dd></div>
+          <div><dt>申报主体</dt><dd>个人或教学团队</dd></div>
+          <div><dt>评选周期</dt><dd>通常每 4 年一届</dd></div>
+          <div><dt>当前任务</dt><dd><mark>先完成资格与证据自检</mark></dd></div>
+        </dl>
+      </aside>
+
+      <div class="hero-index" aria-hidden="true"><span>01</span><i></i><small>SHANGHAI<br />TEACHING<br />ACHIEVEMENT</small></div>
+    </section>
+
+    <section class="signal-strip" aria-label="关键信息">
+      <article><span>01</span><p>主办单位<strong>上海市教育委员会</strong></p></article>
+      <article><span>02</span><p>申报方式<strong>校内遴选・单位推荐</strong></p></article>
+      <article><span>03</span><p>核心证据<strong>实践效果・应用推广</strong></p></article>
+      <article><span>04</span><p>信息状态<strong>原型数据・以官方通知为准</strong></p></article>
+    </section>
+
+    <div class="content-layout">
+      <aside class="chapter-rail" aria-label="页面目录">
+        <div class="rail-label">DOSSIER / 01</div>
+        <a class="active" href="#orientation"><b>01</b><span>发展定位</span></a>
+        <a href="#route"><b>02</b><span>申报路径</span></a>
+        <a href="#eligibility"><b>03</b><span>资格判断</span></a>
+        <a href="#materials"><b>04</b><span>材料证据</span></a>
+        <a href="#resources"><b>05</b><span>资源来源</span></a>
+        <div class="rail-progress"><span id="chapterProgress"></span></div>
+      </aside>
+
+      <div class="document-flow">
+        <section class="chapter reveal" id="orientation">
+          <header class="chapter-heading">
+            <div><span>01 / ORIENTATION</span><h2>你正处在哪个<br />教师发展阶段？</h2></div>
+            <p>先判断你当前的专业发展任务，再决定是否进入教学成果奖的申报路径。</p>
+          </header>
+
+          <div class="stage-atlas">
+            <div class="stage-track" role="tablist" aria-label="教师发展阶段">
+              <div class="track-line"><span id="stageLine"></span></div>
+              <button class="stage-node" data-stage="0" role="tab"><i>01</i><span>新锐起步</span><small>0–3 年</small></button>
+              <button class="stage-node active" data-stage="1" role="tab"><i>02</i><span>骨干凝练</span><small>3–8 年</small></button>
+              <button class="stage-node" data-stage="2" role="tab"><i>03</i><span>示范引领</span><small>8年+</small></button>
+              <button class="stage-node" data-stage="3" role="tab"><i>04</i><span>成果辐射</span><small>团队 / 平台</small></button>
+            </div>
+            <article class="stage-detail" id="stageDetail" aria-live="polite"></article>
+          </div>
+        </section>
+
+        <section class="chapter reveal" id="route">
+          <header class="chapter-heading split-heading">
+            <div><span>02 / APPLICATION ROUTE</span><h2>从教学实践到<br />成果获奖的全路径</h2></div>
+            <div class="route-state"><small>当前查看</small><strong id="routeCounter">01 / 06</strong></div>
+          </header>
+
+          <div class="route-map">
+            <div class="route-steps" role="tablist" aria-label="申报流程">
+              <button class="route-step active" data-step="0"><b>01</b><span>成果盘点</span><small>WEEK 01–02</small></button>
+              <button class="route-step" data-step="1"><b>02</b><span>证据建档</span><small>WEEK 03–06</small></button>
+              <button class="route-step" data-step="2"><b>03</b><span>成果凝练</span><small>WEEK 07–10</small></button>
+              <button class="route-step" data-step="3"><b>04</b><span>校内遴选</span><small>WEEK 11–12</small></button>
+              <button class="route-step" data-step="4"><b>05</b><span>专家评审</span><small>WEEK 13–15</small></button>
+              <button class="route-step" data-step="5"><b>06</b><span>成果辐射</span><small>LONG TERM</small></button>
+            </div>
+            <article class="route-detail" id="routeDetail" aria-live="polite"></article>
+          </div>
+        </section>
+
+        <section class="chapter reveal" id="eligibility">
+          <header class="chapter-heading">
+            <div><span>03 / ELIGIBILITY</span><h2>三步完成<br />申报资格自检</h2></div>
+            <p>这不是正式资格审查，而是帮助教师快速判断“现在是否值得进入申报准备”。</p>
+          </header>
+          <div class="eligibility-grid">
+            <label class="question-card"><input type="checkbox" class="eligibility-check" /><span class="checkmark"></span><b>01</b><strong>是否已持续实践至少 4 年？</strong><small>成果需经过稳定、持续的教学实践检验。</small></label>
+            <label class="question-card"><input type="checkbox" class="eligibility-check" /><span class="checkmark"></span><b>02</b><strong>是否拥有可验证的效果证据？</strong><small>包括学习成效、实践记录、同行评价与应用反馈。</small></label>
+            <label class="question-card"><input type="checkbox" class="eligibility-check" /><span class="checkmark"></span><b>03</b><strong>是否已产生示范与推广价值？</strong><small>成果不只属于一门课，还能被更多教师理解和复用。</small></label>
+          </div>
+          <div class="eligibility-result" id="eligibilityResult">
+            <span class="result-score">0<small>/3</small></span>
+            <div><small>动态评估</small><strong>请完成上方三项自检</strong><p>我们会根据你已具备的条件，给出下一步准备建议。</p></div>
+          </div>
+        </section>
+
+        <section class="chapter reveal" id="materials">
+          <header class="chapter-heading split-heading">
+            <div><span>04 / EVIDENCE DESK</span><h2>把材料清单变成<br />可见的证据工程</h2></div>
+            <div class="completion-ring" id="completionRing"><strong id="completionNumber">0%</strong><small>READY</small></div>
+          </header>
+
+          <div class="material-board">
+            <div class="material-list">
+              <label><input type="checkbox" class="material-check" /><span>01</span><div><strong>教学成果申报书</strong><small>成果概述・主要问题・创新方案</small></div><i>PDF / DOCX</i></label>
+              <label><input type="checkbox" class="material-check" /><span>02</span><div><strong>教学成果报告</strong><small>理念模型・实施过程・成效与反思</small></div><i>CORE</i></label>
+              <label><input type="checkbox" class="material-check" /><span>03</span><div><strong>实践检验证明</strong><small>课程记录・连续年限・运行数据</small></div><i>EVIDENCE</i></label>
+              <label><input type="checkbox" class="material-check" /><span>04</span><div><strong>效果与推广材料</strong><small>应用证明・同行评价・辐射范围</small></div><i>IMPACT</i></label>
+              <label><input type="checkbox" class="material-check" /><span>05</span><div><strong>成果展示附件</strong><small>课例・微课・平台・论文与学习作品</small></div><i>MEDIA</i></label>
+            </div>
+            <aside class="evidence-note">
+              <span class="note-index">EVIDENCE<br />PRINCIPLE</span>
+              <blockquote>材料不是附件的堆积，而是一条能够回答“为什么这是优秀教学成果”的证据链。</blockquote>
+              <div class="evidence-chain"><span>问题</span><i>→</i><span>行动</span><i>→</i><span>证据</span><i>→</i><span>影响</span></div>
+              <button class="line-button" id="resetMaterials">重置材料进度</button>
+            </aside>
+          </div>
+        </section>
+
+        <section class="chapter reveal" id="resources">
+          <header class="chapter-heading">
+            <div><span>05 / SOURCE & RESOURCES</span><h2>所有路径，<br />最终回到官方依据</h2></div>
+            <p>页面负责帮你理解与准备，不替代当年度的正式申报通知。</p>
+          </header>
+          <div class="resource-grid">
+            <article class="featured-resource">
+              <span>OFFICIAL NOTICE / 优先阅读</span>
+              <h3>2026 年上海市教学成果奖评选通知</h3>
+              <p>确认申报时间、推荐限额、材料格式、评审规则与公示要求。</p>
+              <button class="resource-action" data-toast="原型页面尚未绑定官方文件链接">查看来源 <span>↗</span></button>
+            </article>
+            <article class="resource-item"><b>01</b><div><small>TEMPLATE</small><strong>申报书填写模板</strong><span>DOCX · 当年度版本</span></div><button data-toast="原型页面尚未绑定下载文件">↓</button></article>
+            <article class="resource-item"><b>02</b><div><small>RUBRIC</small><strong>教学成果评审维度</strong><span>PDF · 准备参考</span></div><button data-toast="原型页面尚未绑定下载文件">↓</button></article>
+            <article class="resource-item"><b>03</b><div><small>CASEBOOK</small><strong>往届优秀成果案例</strong><span>WEB · 按领域筛选</span></div><button data-toast="原型页面尚未绑定案例库">↗</button></article>
+          </div>
+          <div class="source-footer"><span>原型页面 · 示例信息</span><p>具体年限、名额、材料与时间以上海市相关主管部门及学校当年度正式通知为准。</p></div>
+        </section>
+      </div>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="brand footer-brand"><span class="brand-seal">FD</span><span><strong>博雅师发</strong><small>FACULTY DEVELOPMENT ATLAS</small></span></div>
+    <p>以发展阶段组织荣誉，以证据路径支持成长。</p>
+    <a href="#top">返回页首 ↑</a>
+  </footer>
+
+  <button class="assistant-trigger" id="assistantTrigger" aria-expanded="false" aria-controls="assistantPanel"><span>导</span><div><small>FACULTY GUIDE</small><strong>发展路径助手</strong></div></button>
+  <aside class="assistant-panel" id="assistantPanel" aria-hidden="true">
+    <header><div><small>FACULTY GUIDE</small><strong>我可以帮你定位下一步</strong></div><button id="assistantClose" aria-label="关闭">×</button></header>
+    <p id="assistantReply">你想先了解自己适合哪个阶段，还是直接查看教学成果奖的准备路径？</p>
+    <div class="assistant-options">
+      <button data-guide="stage">判断我的发展阶段</button>
+      <button data-guide="route">告诉我从哪里开始</button>
+      <button data-guide="material">我已在准备申报材料</button>
+    </div>
+  </aside>
+  <div class="toast" id="toast" role="status"></div>
+
+  <script src="app.js"></script>
+</body>
+</html>
